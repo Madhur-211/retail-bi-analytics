@@ -1,0 +1,101 @@
+product_id,product_name,category,cost_price,retail_price
+1,Product 1,Snacks,59.01,126.42
+2,Product 2,Personal Care,37.1,64.59
+3,Product 3,Snacks,196.49,322.65
+4,Product 4,Household,197.13,430.0
+5,Product 5,Snacks,140.37,215.03
+6,Product 6,Grocery,81.29,126.9
+7,Product 7,Personal Care,56.66,82.02
+8,Product 8,Grocery,115.87,214.15
+9,Product 9,Household,77.75,135.13
+10,Product 10,Snacks,198.46,492.42
+11,Product 11,Snacks,160.68,385.03
+12,Product 12,Personal Care,87.46,131.52
+13,Product 13,Beverages,131.57,223.85
+14,Product 14,Grocery,160.18,209.62
+15,Product 15,Personal Care,58.78,122.0
+16,Product 16,Grocery,53.84,70.44
+17,Product 17,Snacks,64.68,96.1
+18,Product 18,Beverages,141.3,281.08
+19,Product 19,Snacks,35.57,78.42
+20,Product 20,Personal Care,180.07,404.16
+21,Product 21,Grocery,50.36,66.23
+22,Product 22,Household,115.41,250.27
+23,Product 23,Beverages,116.88,177.93
+24,Product 24,Beverages,29.87,49.43
+25,Product 25,Grocery,116.51,267.89
+26,Product 26,Beverages,98.78,131.18
+27,Product 27,Snacks,64.24,141.07
+28,Product 28,Personal Care,99.35,199.25
+29,Product 29,Snacks,193.66,357.92
+30,Product 30,Snacks,36.94,78.16
+31,Product 31,Grocery,146.46,226.34
+32,Product 32,Personal Care,52.36,88.98
+33,Product 33,Personal Care,70.17,107.3
+34,Product 34,Beverages,183.14,259.74
+35,Product 35,Snacks,157.42,313.96
+36,Product 36,Beverages,148.62,352.75
+37,Product 37,Personal Care,176.65,368.36
+38,Product 38,Grocery,100.33,245.49
+39,Product 39,Snacks,11.58,14.07
+40,Product 40,Personal Care,108.41,134.15
+41,Product 41,Grocery,56.44,118.76
+42,Product 42,Household,179.24,314.13
+43,Product 43,Beverages,111.21,234.94
+44,Product 44,Grocery,166.0,387.42
+45,Product 45,Personal Care,82.49,141.22
+46,Product 46,Personal Care,33.25,53.89
+47,Product 47,Snacks,178.64,221.1
+48,Product 48,Beverages,56.32,115.6
+49,Product 49,Grocery,121.0,232.09
+50,Product 50,Beverages,187.74,433.89
+51,Product 51,Household,105.63,209.48
+52,Product 52,Personal Care,190.85,396.48
+53,Product 53,Snacks,34.95,58.72
+54,Product 54,Snacks,157.91,257.6
+55,Product 55,Household,102.16,205.55
+56,Product 56,Beverages,164.23,214.71
+57,Product 57,Beverages,41.26,64.65
+58,Product 58,Personal Care,73.41,100.03
+59,Product 59,Beverages,182.91,425.34
+60,Product 60,Beverages,23.37,44.39
+61,Product 61,Snacks,99.2,159.79
+62,Product 62,Grocery,135.41,211.78
+63,Product 63,Personal Care,58.11,131.64
+64,Product 64,Personal Care,41.07,84.23
+65,Product 65,Personal Care,24.16,54.88
+66,Product 66,Personal Care,49.87,92.66
+67,Product 67,Beverages,159.5,317.98
+68,Product 68,Beverages,178.25,389.6
+69,Product 69,Personal Care,59.72,104.1
+70,Product 70,Snacks,183.18,344.69
+71,Product 71,Household,119.46,172.11
+72,Product 72,Snacks,170.3,264.51
+73,Product 73,Personal Care,112.31,183.1
+74,Product 74,Personal Care,116.88,195.2
+75,Product 75,Grocery,22.87,37.53
+76,Product 76,Personal Care,46.45,56.67
+77,Product 77,Personal Care,178.3,221.22
+78,Product 78,Personal Care,96.59,136.22
+79,Product 79,Beverages,186.06,228.65
+80,Product 80,Snacks,176.27,227.14
+81,Product 81,Grocery,152.7,235.92
+82,Product 82,Grocery,181.56,320.61
+83,Product 83,Personal Care,109.41,232.06
+84,Product 84,Beverages,168.18,231.03
+85,Product 85,Snacks,109.8,225.58
+86,Product 86,Beverages,153.28,282.49
+87,Product 87,Grocery,116.12,190.02
+88,Product 88,Personal Care,132.19,246.39
+89,Product 89,Snacks,52.11,112.79
+90,Product 90,Household,142.17,187.99
+91,Product 91,Snacks,23.49,48.91
+92,Product 92,Beverages,165.24,322.93
+93,Product 93,Beverages,99.55,127.4
+94,Product 94,Snacks,189.65,293.93
+95,Product 95,Beverages,168.84,229.08
+96,Product 96,Grocery,141.86,247.13
+97,Product 97,Beverages,116.72,211.72
+98,Product 98,Personal Care,14.43,25.56
+99,Product 99,Grocery,10.78,15.99
+100,Product 100,Beverages,17.14,25.5
